@@ -1,0 +1,9 @@
+[2026-05-25T09:10:24.727Z] [INFO] Application started
+[2026-05-25T09:10:24.740Z] [WARN] Memory usage is high
+[2026-05-25T09:10:24.741Z] [ERROR] Database connection failed
+[2026-05-25T09:18:24.157Z] [INFO] Application started
+[2026-05-25T09:18:24.163Z] [WARN] Memory usage is high
+[2026-05-25T09:18:24.164Z] [ERROR] Database connection failed
+[2026-05-25T09:18:50.424Z] [INFO] Application started
+[2026-05-25T09:18:50.430Z] [WARN] Memory usage is high
+[2026-05-25T09:18:50.431Z] [ERROR] Database connection failed
