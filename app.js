@@ -40,3 +40,49 @@ const user = new UserBuilder(
 .build();
 
 console.log(user.getDetails());
+
+
+
+// ADAPTOR
+
+const RestAPIAdapter =
+    require("./adaptor/adaptor");
+
+const notificationService =
+    new RestAPIAdapter();
+
+const response =
+    notificationService.send(
+        "Welcome to the platform!"
+    );
+
+console.log(response);
+
+// DECORATOR
+
+const { getProfile } =
+    require("./decorator/apiHandler");
+
+const withAuth =
+    require("./decorator/authDecorator");
+
+const protectedProfileHandler =
+    withAuth(getProfile);
+
+
+const req1 = {
+    user: {
+        id: 1,
+        name: "Dhananjay"
+    }
+};
+
+console.log(
+    protectedProfileHandler(req1)
+);
+
+const req2 = {};
+
+console.log(
+    protectedProfileHandler(req2)
+);
